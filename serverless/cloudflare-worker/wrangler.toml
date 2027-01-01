@@ -1,0 +1,6 @@
+name = "devfolio-lite-api"
+main = "worker.js"
+compatibility_date = "2027-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://devfolio-lite.pages.dev"

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devfolio-lite.pages.dev/sitemap.xml
